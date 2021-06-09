@@ -6,5 +6,5 @@ We will probably need to use a combination of continous regress and classificati
 
 [Symbolic regression](https://en.wikipedia.org/wiki/Symbolic_regression#:~:text=Symbolic%20Regression%20(SR)%20is%20a,starting%20point%20to%20the%20algorithm.) could also be a promising lead.
 
-This may be a case where [continous graph neural networks](#https://arxiv.org/abs/1912.00967) are needed for accuracy. 
+This may be a case where [continous graph neural networks](#https://arxiv.org/abs/1912.00967) are needed for accuracy. To clarify, continous graph neural networks use dynamical systems to model the nodes of a neural network. This is appropriate since dynamical systems can capture the complexity of chaotic maps and integral symmetries produce chaotic maps.
 
