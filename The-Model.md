@@ -10,4 +10,4 @@ The model in order to have any kind of reasonable accuracy will have to be a dee
 
 - [Graph embedding for deep learning](https://towardsdatascience.com/overview-of-deep-learning-on-graph-embeddings-4305c10ad4a4) might also be a promising lead if we can successfully map symbolic expressions as graphs
 
-
+- [Decision tree for graph structured data](http://www.ar.sanken.osaka-u.ac.jp/~motoda/papers/fi05_waro.pdf) may be a potential classifier as we can write symbolic expressions as graph structured data.
